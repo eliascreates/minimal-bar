@@ -1,4 +1,4 @@
-import { ChevronRight, Search } from "lucide-react";
+import { ChevronRight, Music2 } from "lucide-react";
 import { cn } from "../utils/cn";
 import { Button } from "./common/Button";
 import { GlazeWmOutput } from "zebar";
@@ -10,7 +10,7 @@ interface TilingControlProps {
 }
 
 export function TilingControl({ glazewm }: TilingControlProps) {
-  const { flowLauncherPath, isLoading } = useConfig();
+  const { noraPath, isLoading } = useConfig();
   
   if (!glazewm) return null;
 
@@ -33,17 +33,17 @@ export function TilingControl({ glazewm }: TilingControlProps) {
 
       <Button
         onClick={() => {
-          if (flowLauncherPath && !isLoading) {
-            console.log("Flow Launcher path:", flowLauncherPath);
-            glazewm.runCommand(`shell-exec ${flowLauncherPath}`);
+          if (noraPath && !isLoading) {
+            console.log("Nora path:", noraPath);
+            glazewm.runCommand(`shell-exec ${noraPath}`);
           } else if (isLoading) {
             console.warn("Configuration is still loading...");
           } else {
-            console.warn("Flow Launcher path not configured in config.json");
+            console.warn("Nora path not configured in config.json");
           }
         }}
       >
-        <Search strokeWidth={3} className="h-3 w-3" />
+        <Music2 strokeWidth={3} className="h-3 w-3" />
       </Button>
 
       <Button onClick={() => glazewm.runCommand("toggle-tiling-direction")}>

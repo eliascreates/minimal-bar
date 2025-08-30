@@ -85,10 +85,11 @@ export const getNumberFromConfig = async (
 };
 
 // Common configuration values used in the application
-export const getFlowLauncherPath = async (): Promise<string> => {
+
+export const getNoraPath = async (): Promise<string> => {
   return await getStringFromConfig(
-    "FLOW_LAUNCHER_PATH",
-    "C:\\Program Files\\FlowLauncher\\Flow.Launcher.exe"
+    "NORA_PATH",
+    "C:\\Users\\ek\\AppData\\Local\\Programs\\Nora\\Nora.exe"
   );
 };
 

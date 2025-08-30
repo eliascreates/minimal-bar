@@ -1,24 +1,26 @@
 import React, { createContext, useContext, useState, useEffect, ReactNode } from 'react';
 import {
-  getFlowLauncherPath,
+  getNoraPath,
   getUseAutoTiling,
   getAutoTilingWebSocketUri,
   getMediaMaxWidth
 } from '../utils/getFromEnv';
 
 interface ConfigContextType {
-  flowLauncherPath: string;
+  // flowLauncherPath removed
   useAutoTiling: boolean;
   autoTilingWebSocketUri: string;
   mediaMaxWidth: string;
+  noraPath: string;
   isLoading: boolean;
 }
 
 const defaultConfig: ConfigContextType = {
-  flowLauncherPath: 'C:\\Program Files\\FlowLauncher\\Flow.Launcher.exe',
+  // flowLauncherPath removed
   useAutoTiling: false,
   autoTilingWebSocketUri: 'ws://localhost:6123',
   mediaMaxWidth: '400',
+  noraPath: 'C:\\Users\\ek\\AppData\\Local\\Programs\\Nora\\Nora.exe',
   isLoading: true
 };
 
@@ -36,18 +38,18 @@ export const ConfigProvider: React.FC<ConfigProviderProps> = ({ children }) => {
   useEffect(() => {
     const loadConfig = async () => {
       try {
-        const [flowLauncherPath, useAutoTiling, autoTilingWebSocketUri, mediaMaxWidth] = await Promise.all([
-          getFlowLauncherPath(),
+        const [useAutoTiling, autoTilingWebSocketUri, mediaMaxWidth, noraPath] = await Promise.all([
           getUseAutoTiling(),
           getAutoTilingWebSocketUri(),
           getMediaMaxWidth(),
+          getNoraPath(),
         ]);
 
         setConfig({
-          flowLauncherPath,
           useAutoTiling,
           autoTilingWebSocketUri,
           mediaMaxWidth,
+          noraPath,
           isLoading: false
         });
       } catch (error) {

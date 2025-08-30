@@ -1,8 +1,8 @@
-# overline-zebar
+# minimal-bar
 
 A fully featured custom widget for [Zebar](https://github.com/glzr-io/zebar).
 
-![Screenshot of overline-zebar in use with GlazeWM, Zen Browser underneath](https://github.com/user-attachments/assets/333feb9c-225d-4be9-84db-cbdc7010e698)
+![Screenshot of minimal-bar in use with GlazeWM, Zen Browser underneath](https://github.com/user-attachments/assets/333feb9c-225d-4be9-84db-cbdc7010e698)
 
 ## Features
 
@@ -29,7 +29,7 @@ A fully featured custom widget for [Zebar](https://github.com/glzr-io/zebar).
 
 ## Installation
 
-**For releases older than Zebar v3, refer to [this branch](https://github.com/mushfikurr/overline-zebar/tree/old/zebar-v2).**
+**For releases older than Zebar v3, refer to [this branch](https://github.com/mushfikurr/minimal-bar/tree/old/zebar-v2).**
 
 Note: If you have local branches from the older branch, the layout has changed:
 
@@ -41,7 +41,7 @@ migrate/zebar-v3 -> main
 ### Option 1: The Zebar Marketplace
 
 1. Right-click the Zebar tray icon, and click **Browse Widgets**  
-2. Search for **"overline-zebar"**  
+2. Search for **"minimal-bar"**  
 3. Click **Install**  
 4. Continue to the [Configuration](#configuration) section
 
@@ -51,7 +51,7 @@ Choose this option if you want to:
 
 - Customize the widget's functionality beyond what is possible with the pre-built version
 - Modify the source code to add new features or change existing ones
-- Contribute to the development of overline-zebar
+- Contribute to the development of minimal-bar
 - Use the latest development version with unreleased features
 
 **Prerequisites:**
@@ -64,8 +64,8 @@ Choose this option if you want to:
 1. Clone the repository to your local machine inside the `.glzr` directory (e.g., `C:/Users/<USER>/.glzr/zebar` on Windows):
 
     ```sh
-    git clone https://github.com/mushfikurr/overline-zebar.git
-    cd overline-zebar
+    git clone https://github.com/mushfikurr/minimal-bar.git
+    cd minimal-bar
     ```
 
 2. Install all required dependencies:
@@ -90,23 +90,23 @@ Choose this option if you want to:
 
 ## Configuration
 
-You can customize various aspects of overline-zebar by editing the `config.json` file. This allows you to change settings without modifying the source code.
+You can customize various aspects of minimal-bar by editing the `config.json` file. This allows you to change settings without modifying the source code.
 
 ### General Configuration
 
 For general Zebar widget configuration:
 
 - Right-click the Zebar tray icon  
-- Go to **Widget Packs > overline-zebar > Pack Settings**
+- Go to **Widget Packs > minimal-bar > Pack Settings**
 
 **Recommended:** Adapt the width of Zebar to your gap and screen resolution.
 
-### overline-zebar Configuration
+### minimal-bar Configuration
 
 - **For pre-built version users**, navigate to:
 
     ```
-    C:\Users\<username>\.glzr\zebar\overline-zebar\dist\public\
+    C:\Users\<username>\.glzr\zebar\minimal-bar\dist\public\
     ```
 
 - **For developers building from source**, navigate to:
@@ -118,7 +118,7 @@ For general Zebar widget configuration:
 #### Configuration Values
 
 ```json
-"FLOW_LAUNCHER_PATH": "C:\\Users\\msy\\AppData\\Local\\FlowLauncher\\Flow.Launcher.exe",
+"FLOW_LAUNCHER_PATH": "C:\\Users\\ek\\AppData\\Local\\PowerToys\\PowerToys.PowerLauncher.exe",
 "USE_AUTOTILING": true,
 "AUTOTILING_WEBSOCKET_URI": "ws://localhost:6123",
 "MEDIA_MAX_WIDTH": "300"

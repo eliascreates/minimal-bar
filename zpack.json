@@ -1,16 +1,16 @@
 {
   "$schema": "https://github.com/glzr-io/zebar/raw/v3.0.1/resources/zpack-schema.json",
-  "name": "overline-zebar",
+  "name": "minimal-bar",
   "version": "0.0.0",
   "description": "Fully featured topbar using React+Vite, Tailwind & Framer Motion. ",
   "tags": [],
   "previewImages": [
     "resources/preview-image-1.png"
   ],
-  "repositoryUrl": "https://github.com/mushfikurr/overline-zebar",
+  "repositoryUrl": "https://github.com/eliascreates/minimal-bar#",
   "widgets": [
     {
-      "name": "overline",
+      "name": "minimal",
       "htmlPath": "./dist/index.html",
       "zOrder": "normal",
       "shownInTaskbar": false,
@@ -34,17 +34,17 @@
       "presets": [
         {
           "name": "default",
-          "anchor": "top_left",
-          "offsetX": "5px",
+          "anchor": "top_center",
+          "offsetX": "0px",
           "offsetY": "4px",
-          "width": "1910px",
+          "width": "1358px",
           "height": "36px",
           "monitorSelection": {
             "type": "all"
           },
           "dockToEdge": {
             "enabled": false,
-            "edge": null,
+            "edge": "top",
             "windowMargin": "0px"
           }
         }

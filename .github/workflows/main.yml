@@ -34,15 +34,15 @@ jobs:
       # Create release folder structure
       - name: Create release folder structure
         run: |
-          mkdir -p overline-zebar/dist
-          cp -r dist/* overline-zebar/dist/
-          cp overline.zebar.json overline-zebar/overline.zebar.json
-          cp public/release-config.json overline-zebar/dist/config.json
-          rm -f overline-zebar/dist/release-config.json
+          mkdir -p minimal-bar/dist
+          cp -r dist/* minimal-bar/dist/
+          cp minimal.zebar.json minimal-bar/minimal.zebar.json
+          cp public/release-config.json minimal-bar/dist/config.json
+          rm -f minimal-bar/dist/release-config.json
 
       # Zip the release folder
       - name: Zip release folder
-        run: zip -r overline-zebar.zip overline-zebar
+        run: zip -r minimal-bar.zip minimal-bar
 
       # Create GitHub Release with the specified version
       - name: Create Release
@@ -63,8 +63,8 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           upload_url: ${{ steps.create_release.outputs.upload_url }}
-          asset_path: ./overline-zebar.zip
-          asset_name: overline-zebar.zip
+          asset_path: ./minimal-bar.zip
+          asset_name: minimal-bar.zip
           asset_content_type: application/zip
 
       # Upload the dist folder as an artifact after the build (keeping this for reference)
